@@ -1,3 +1,5 @@
+## 使用NumJar
+
 NumJar对象是整个numjar所有方法的入口对象。全局单实例。
 
 ```java
@@ -13,7 +15,7 @@ public class Test {
 
 
 
-创建Array
+## 创建Array
 
 Array1D、Array2D是numjar的基本数据结构。本质就是一维数组与二维数组。在这里二维数组一般也被称为矩阵。
 
@@ -27,7 +29,7 @@ Array2D array = nj.array(x);
 
 
 
-一维数组的生成
+## 一维数组的生成
 
 ```java
 // 生成：[10.0, 12.0, 14.0, 16.0, 18.0]
