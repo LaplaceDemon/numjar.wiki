@@ -29,7 +29,7 @@ Array2D array = nj.array(x);
 
 
 
-## 一维数组的生成
+### 一维数组的生成
 
 ```java
 // 生成：[10.0, 12.0, 14.0, 16.0, 18.0]
@@ -44,7 +44,7 @@ Array1D linspace = nj.linspace(10, 30, 3);
 
 
 
-生成所有元素都为0的矩阵
+### 生成所有元素都为0的矩阵
 
 ```java
 Array2D array = nj.zeros(2, 3);
@@ -59,7 +59,7 @@ Array2D array = nj.zeros(2, 3);
 
 
 
-生成所有元素都为1的矩阵
+### 生成所有元素都为1的矩阵
 
 ```java
 Array2D array = nj.ones(2, 3);
@@ -74,7 +74,7 @@ Array2D array = nj.ones(2, 3);
 
 
 
-复制矩阵
+### 复制矩阵
 
 ```java
 // 创建矩阵。
@@ -86,8 +86,10 @@ Array2D copyArray = array.copy();
 
 
 
-数学计算
+## 数学计算
 
+### 对每个元素进行数学计算
+ 
 ```java
 // 创建矩阵
 double[][] x = {{1,2},{3,4}};
@@ -111,7 +113,7 @@ Array2D tan = nj.tan(array);
 
 
 
-矩阵乘法
+### 矩阵乘法
 
 ```java
 // 创建矩阵
@@ -124,7 +126,7 @@ Array2D dot = nj.dot(a0, a1);
 
 
 
-求行列式的值
+### 求行列式的值
 
 ```java
 // 创建矩阵
@@ -137,7 +139,7 @@ double det = nj.linalg.det(array);
 
 
 
-矩阵求逆
+### 矩阵求逆
 
 ```java
 // 创建矩阵
@@ -149,10 +151,7 @@ Array2D invArray = nj.linalg.inv(array);
 ```
 
 
-
-
-
-矩阵的LU分解
+### 矩阵的LU分解
 
 ```java
 // 创建矩阵
