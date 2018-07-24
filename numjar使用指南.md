@@ -1,6 +1,4 @@
-# numjar使用指南
-
-NumJar对象整个numjar所有方法的入口对象。全局单实例。
+NumJar对象是整个numjar所有方法的入口对象。全局单实例。
 
 ```java
 import sjq.light.numjar;
